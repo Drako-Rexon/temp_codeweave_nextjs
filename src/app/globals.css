@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 255 67% 96%;
+    --foreground: 255 20% 15%;
+    --card: 255 67% 99%;
+    --card-foreground: 255 20% 15%;
+    --popover: 255 67% 99%;
+    --popover-foreground: 255 20% 15%;
+    --primary: 255 68% 35%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 255 60% 90%;
+    --secondary-foreground: 255 68% 35%;
+    --muted: 255 60% 92%;
+    --muted-foreground: 255 20% 45%;
+    --accent: 328 84% 55%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 255 60% 88%;
+    --input: 255 60% 88%;
+    --ring: 255 68% 35%;
+    --radius: 0.5rem;
+  }
+  .dark {
+    --background: 255 20% 10%;
+    --foreground: 255 10% 85%;
+    --card: 255 20% 12%;
+    --card-foreground: 255 10% 85%;
+    --popover: 255 20% 12%;
+    --popover-foreground: 255 10% 85%;
+    --primary: 328 84% 65%;
+    --primary-foreground: 328 84% 10%;
+    --secondary: 255 20% 20%;
+    --secondary-foreground: 255 10% 85%;
+    --muted: 255 20% 15%;
+    --muted-foreground: 255 10% 65%;
+    --accent: 256 78% 75%;
+    --accent-foreground: 256 78% 10%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 255 20% 20%;
+    --input: 255 20% 20%;
+    --ring: 328 84% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .gradient-background {
+    background-size: 200% 200%;
+    animation: gradient-animation 15s ease infinite;
+  }
+
+  @keyframes gradient-animation {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+}

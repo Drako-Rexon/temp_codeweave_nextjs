@@ -1,0 +1,41 @@
+
+{
+  "hero": {
+    "url": "https://picsum.photos/seed/12/1200/800",
+    "width": 1200,
+    "height": 800,
+    "hint": "modern architecture"
+  },
+  "about": {
+    "url": "https://picsum.photos/seed/45/600/400",
+    "width": 600,
+    "height": 400,
+    "hint": "team collaboration"
+  },
+  "process": {
+    "url": "https://picsum.photos/seed/88/800/600",
+    "width": 800,
+    "height": 600,
+    "hint": "digital strategy"
+  },
+  "testimonials": [
+    {
+      "url": "https://picsum.photos/seed/person1/100/100",
+      "width": 100,
+      "height": 100,
+      "hint": "professional person"
+    },
+    {
+      "url": "https://picsum.photos/seed/person2/100/100",
+      "width": 100,
+      "height": 100,
+      "hint": "business woman"
+    },
+    {
+      "url": "https://picsum.photos/seed/person3/100/100",
+      "width": 100,
+      "height": 100,
+      "hint": "entrepreneur man"
+    }
+  ]
+}
